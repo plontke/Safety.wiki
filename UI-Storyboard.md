@@ -1,1 +1,0 @@
-![](https://github.com/plontke/Safety/blob/master/Doc/UIStoryboard.pdf)
