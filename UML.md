@@ -1,1 +1,1 @@
-![]https://github.com/plontke/Safety/blob/master/Doc/iInspect.png
+![](https://github.com/plontke/Safety/blob/master/Doc/iInspect.png)
