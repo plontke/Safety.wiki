@@ -2,6 +2,8 @@ Roles
 	- Safety Lead
 	- Operator 
 	- User 
+
+
 1.1.1: As a Safety Lead I want to be able to pull the safety inspections for individual items in each building.  
 
 
@@ -63,4 +65,43 @@ Roles
 1.3.3: As a user I want to be able to view a list of items in a building that must be inspected
 
 
-1.3.4: As a user I want to be able to review inspections that have been previosly completed, whether it be by me or by someone else.  
+1.3.4: As a user I want to be able to review inspections that have been previosly completed, whether it be by me or by someone else. 
+
+
+
+
+
+
+2.1.1 As a worker I want to be able to create a work order, for a piece of equipment 
+
+
+2.1.2 As a worker I want to be able to add pictures, and notes to work orders to indicate what piece of equipment the work order is for 
+
+2.1.3 As a worker I want to be able to view the history of a parts work orders 
+
+
+2.1.4 As a worker I want to receive both notifications and emails to when a work order I originated has changed statuses
+
+2.1.5 As a worker I want to see a list of work orders that I am meant to complete in order of how critical they are. eg. 1 emergency, 2 critical, 3 not very ect. 
+
+
+2.1.6 As a worker I want to be able to see what status my work order is at, eg. Status 10: created, Status 20: Approved, status 30: Ready to be done, Status 40: Ready to be done, Status 50: finished, Status 60: Cancelled 
+
+
+2.1.7 As a worker I want to be able to mark a work order as complete and the proper status bump is done when this is done 
+
+2.1.8 As a worker I want to be able to create a piece of equipment that can have a history of work orders on it 
+
+
+2.2.1 As a foreman I want to be able to create and finish work orders just like a worker 
+
+2.2.2 As a foreman I want to able to approve work orders
+
+2.2.3 As a foreman I want to be able to deny work orders
+
+2.2.4 As a foreman I want all the functionality that the worker has as well 
+
+2.2.5 As a foreman I want to be able to see the work orders that need approval, and receive a notification that there is work orders 
+
+
+ 
